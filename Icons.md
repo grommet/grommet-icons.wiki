@@ -67,10 +67,10 @@
 | Camera | ![Camera](https://rawgithub.com/grommet/grommet-icons/master/public/img/camera.svg) |
 | Capacity | ![Capacity](https://rawgithub.com/grommet/grommet-icons/master/public/img/capacity.svg) |
 | Car | ![Car](https://rawgithub.com/grommet/grommet-icons/master/public/img/car.svg) |
+| CaretDown | ![CaretDown](https://rawgithub.com/grommet/grommet-icons/master/public/img/caret-down.svg) |
 | CaretNext | ![CaretNext](https://rawgithub.com/grommet/grommet-icons/master/public/img/caret-next.svg) |
 | CaretPrevious | ![CaretPrevious](https://rawgithub.com/grommet/grommet-icons/master/public/img/caret-previous.svg) |
-| CarrotDown | ![CarrotDown](https://rawgithub.com/grommet/grommet-icons/master/public/img/carrot-down.svg) |
-| CarrotUp | ![CarrotUp](https://rawgithub.com/grommet/grommet-icons/master/public/img/carrot-up.svg) |
+| CaretUp | ![CaretUp](https://rawgithub.com/grommet/grommet-icons/master/public/img/caret-up.svg) |
 | Cart | ![Cart](https://rawgithub.com/grommet/grommet-icons/master/public/img/cart.svg) |
 | CatalogOption | ![CatalogOption](https://rawgithub.com/grommet/grommet-icons/master/public/img/catalog-option.svg) |
 | Catalog | ![Catalog](https://rawgithub.com/grommet/grommet-icons/master/public/img/catalog.svg) |
